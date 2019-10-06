@@ -1,6 +1,6 @@
 # Audit de performance : todolistme.net vs. todolistapp
 
-Nous allons présenter dans cette partie un comparatif de performance entre l'application [todolistme.net]() et notre application, [todolistapp]().
+Nous allons présenter dans cette partie un comparatif de performance entre l'application [todolistme.net](http://todolistme.net/) et notre application, [todolistapp](http://dev.thomas-claireau.fr/todolistapp/).
 
 Pour plus de fidélité au niveau des tests de performance, nous avons hébergé notre application sur un serveur en ligne (hébergeur o2switch).
 
@@ -28,7 +28,7 @@ Paramètres de l'audit google :
 
 ## Résultats des relevés de performance
 
-### [todolistme.net]()
+### [todolistme.net](http://todolistme.net/)
 
 #### Avec la publicité
 
@@ -52,7 +52,7 @@ Paramètres de l'audit google :
 | Chargement du DOM (s)     | 1,31 | 1,73 | 1,51 | 1,28 | 1,58 | 1,48  |
 | Chargement de la page (s) | 3,27 | 3,63 | 3,18 | 3,58 | 3,23 | 3,38  |
 
-### [todolistapp]() - Notre application
+### [todolistapp](http://dev.thomas-claireau.fr/todolistapp/) - Notre application
 
 Par défaut, notre application ne charge pas de publicité.
 
@@ -65,6 +65,38 @@ Par défaut, notre application ne charge pas de publicité.
 | Chargement du DOM (s)     | 0,74  | 0,48  | 0,48  | 0,42  | 0,31  | 0,49  |
 | Chargement de la page (s) | 0,75  | 0,48  | 0,49  | 0,43  | 0,32  | 0,49  |
 
+## Relevés de performance avec l'outil "Audit" de Chrome Dev Tools
+
+Pour visualiser les résultats des tests de performance réalisés par Google, vous pouvez suivre les liens suivants :
+
+-> [todolistme.net (avec pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_avec_pub.html)
+-> [todolistme.net (sans pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_sans_pub.html)
+-> [todolistapp](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_audit.html)
+
 ## Conclusions
+
+todolistme (avec pub) :
+
+- chargement infini des ressources due au chargement de la pub (le dom se charge mais ce n'est pas optimisé)
+- image pas au bon format
+- la page d'accueil lente à charger (chargement des pubs, pas de minification js / css)
+- pas de système de cache efficace pour les assets (css, img, js)
+- le nombre de requete est trop important : trop de requete pour les pubs (préféré l'utilisation d'un outil pour la pub, le plus opti étant google ads)
+- utilisé https sur le site : l'application enregistre les todos des utilisateurs dans le local storage, il est donc préférable de charger le site sur un canal sécurisé
+- la version de jquery (2.2.4) n'est pas à jour et contient des failles de sécurité
+
+todolistme (sans pub) :
+
+- résultats meilleurs car la pub n'est pas chargée, mais toujours des problèmes concernant les images, l'https, et la version de jquery
+- nombre de requete beaucoup moins important car la pub n'est pas chargé
+
+todolistapp :
+
+- performances optimales : le nombre de requete est faible, le poids des ressources à charger aussi.
+- A prendre en considération : il n'y a pas de pub
+- Axes d'amélioration : 
+  - https
+  - charger direct le css et les images (pour gagner plusieurs requetes) -> config webpack ?
+  - minifier le js et le css
 
 ### 
