@@ -4,7 +4,7 @@ Nous allons présenter dans cette partie un comparatif de performance entre l'ap
 
 Pour plus de fidélité au niveau des tests de performance, nous avons hébergé notre application sur un serveur en ligne (hébergeur o2switch).
 
-## Explication du test de performance
+## Explication du test de performance <span id="explication"></span>
 
 Nous faisons 5 tests de performance identique par site. Sur chaque donnée récoltée, nous ferons ensuite la moyenne des 5 tests afin d'avoir des résultats fiables sur lesquels nous appuyer.
 
@@ -26,7 +26,7 @@ Paramètres de l'audit google :
 -   Sur Desktop
 -   Performance / Best practices
 
-## Résultats des relevés de performance
+## Résultats des relevés de performance <span id="resultats"></span>
 
 ### [todolistme.net](http://todolistme.net/)
 
@@ -65,7 +65,7 @@ Par défaut, notre application ne charge pas de publicité.
 | Chargement du DOM (s)     | 0,74  | 0,48  | 0,48  | 0,42  | 0,31  | 0,49  |
 | Chargement de la page (s) | 0,75  | 0,48  | 0,49  | 0,43  | 0,32  | 0,49  |
 
-## Relevés de performance avec l'outil "Audit" de Chrome Dev Tools
+## Relevés de performance avec l'outil "Audit" de Chrome Dev Tools <span id="resultats-cdt"></span>
 
 Pour visualiser les résultats des tests de performance réalisés par Google, vous pouvez suivre les liens suivants :
 
@@ -73,7 +73,7 @@ Pour visualiser les résultats des tests de performance réalisés par Google, v
 -> [todolistme.net (sans pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_sans_pub.html)
 -> [todolistapp](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_audit.html)
 
-## Conclusions
+## Conclusions <span id="conclusions"></span>
 
 Nos résultats ainsi que les comptes rendu de l'outil "Audits" de Google nous permettent de montrer que le site todolistme.net est beaucoup moins performant que notre application. Néanmoins, tous les résultats présentés ici sont à nuancer car la pub présente sur le site todolistme.net joue un rôle important sur la performance du site. Pour celà, nous avons réaliser deux tests sur le site todolistme.net : avec et sans pub (à l'aide d'un bloqueur de publicité).
 
