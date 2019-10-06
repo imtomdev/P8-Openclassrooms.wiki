@@ -67,9 +67,9 @@ Par défaut, notre application ne charge pas de publicité.
 
 Pour visualiser les résultats des tests de performance réalisés par Google, vous pouvez suivre les liens suivants :
 
--> [todolistme.net (avec pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_avec_pub.html)
--> [todolistme.net (sans pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_sans_pub.html)
--> [todolistapp](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_audit.html)
+-   [todolistme.net (avec pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_avec_pub.html)
+-   [todolistme.net (sans pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_sans_pub.html)
+-   [todolistapp](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_audit.html)
 
 <h2 id="conclusions">Conclusions</h2>
 
