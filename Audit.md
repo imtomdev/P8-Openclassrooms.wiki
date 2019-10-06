@@ -14,17 +14,17 @@ Concernant l'application [todolistme.net](), nous avons aussi réaliser des test
 
 ### Bonus : relevés de performance avec l'outil "Audit" de Google Dev Tools
 
-Pour compléter nos données, nous avons aussi effectué un test sur chaque application (+ un avec bloqueur de pub pour todolistme.net) avec l'outil d'Audits de Chrome dev tools. 
+Pour compléter nos données, nous avons aussi effectué un test sur chaque application (+ un avec bloqueur de pub pour todolistme.net) avec l'outil d'Audits de Chrome dev tools.
 
 Grâce à ces données, nous allons pouvoir allez plus loin dans notre audit afin d'optimiser notre application.
 
 Cette outil nous permet de réaliser un test encore plus fiable sur chaque application car il simule la même connexion entre les tests.
 
-Paramètres de l'audit google : 
+Paramètres de l'audit google :
 
-- Throttling : Connexion 4G optimale
-- Sur Desktop
-- Performance / Best practices
+-   Throttling : Connexion 4G optimale
+-   Sur Desktop
+-   Performance / Best practices
 
 ## Résultats des relevés de performance
 
@@ -79,7 +79,7 @@ Nos résultats ainsi que les comptes rendu de l'outil "Audits" de Google nous pe
 
 ### todolistme.net : pub vs sans pub
 
-Les résultats sont ici logiques : le chargement de la page est beaucoup plus rapide sur le site quand les pubs ne sont pas chargées. 
+Les résultats sont ici logiques : le chargement de la page est beaucoup plus rapide sur le site quand les pubs ne sont pas chargées.
 
 Au niveau de nos résultats, nous avons observé que le chargement total des ressources étaient "infini" quand le site chargait les pubs. Cela est du au fait que la publicité n'est pas bien optimisée.
 
@@ -95,7 +95,7 @@ Le format des images n'est pas bon sur le site todolistme.net. Il faut faire att
 
 #### Traitements des sources js et css
 
-D'une application à l'autre, les sources js et css pourraient être optimisées. Pour commencer, le javascript et le css ne sont pas minifiés. Lors du passage en production d'une application, il est essentiel de minifier les fichiers javascript et css afin d'optimiser, une nouvelle fois, le poids des ressources chargées. 
+D'une application à l'autre, les sources js et css pourraient être optimisées. Pour commencer, le javascript et le css ne sont pas minifiés. Lors du passage en production d'une application, il est essentiel de minifier les fichiers javascript et css afin d'optimiser, une nouvelle fois, le poids des ressources chargées.
 
 Concrêtement la minification d'un fichier permet de supprimer les espaces et les sauts de ligne entre les lignes de code et réduire la longueur des variables. Le code devient incompréhensible, c'est pour celà qu'il faut seulement lorsqu'une application est entièrement fonctionnelle.
 
@@ -113,11 +113,13 @@ Cela nous permet d'introduire dans cet audit le concept de gestion des paquets u
 
 Une amélioration possible de notre application serait d'utilisé Webpack, le gestionnaire de module qui nous permettrait de rectifier plusieurs choses sur l'application :
 
-- Minifier le JS et le CSS
-- Diminuer le nombre de requête dans le fichier index.html
-- Pouvoir utiliser le lazyLoading qui permet de charger seulement le code quand on en a besoin (augmentation des performances)
-- Avoir un système de cache plus efficace
-- Lors du développement : avoir une gestion des erreurs plus efficaces (couplé à nos tests unitaires)
-- Le code de l'application serait plus maintenable
+-   Minifier le JS et le CSS
+-   Diminuer le nombre de requête dans le fichier index.html
+-   Pouvoir utiliser le lazyLoading qui permet de charger seulement le code quand on en a besoin (augmentation des performances)
+-   Avoir un système de cache plus efficace
+-   Lors du développement : avoir une gestion des erreurs plus efficaces (couplé à nos tests unitaires)
+-   Le code de l'application serait plus maintenable
 
-Vous pouvez observer une version de l'[application en Webpack ici]() ainsi que [le code optimisé]()
+Vous pouvez observer une version de l'[application en Webpack ici](http://dev.thomas-claireau.fr/todolistapp/webpack/) ainsi que [le code optimisé](https://github.com/thomas-claireau/P8-Openclassrooms/tree/webpack)
+
+A titre de comparaison, vous pouvez aussi [observer le résultat](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_webpack_audit) de l'audit de Chrome Dev Tools
