@@ -1,5 +1,3 @@
-# Fonctionnement du projet (non technique)
-
 Cette partie vous explique comment utiliser la meilleure application "to-do-list" du monde !
 
 Une to-do-list est une liste de tâche. Cette application vous permet de renseigner autant de tâches que vous voulez et de suivre l'avancée de vos tâches, d'un jour sur l'autre.
