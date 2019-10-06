@@ -12,4 +12,7 @@
     5. [Montreer toutes les todos terminées]()
     6. [Supprimer les todos terminées]()
 2. [Documentation technique]()
-3. [Audit de l'application et d'un concurrent direct](https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Audit#conclusions)
+3. [Audit de l'application et d'un concurrent direct](https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Audit)
+    1. [Explications de l'audit](https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Audit#explications)
+    2. [Résultats](https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Audit#resultats)
+    3. [Conclusions](https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Audit#conclusions)

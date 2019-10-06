@@ -4,7 +4,7 @@ Nous allons présenter dans cette partie un comparatif de performance entre l'ap
 
 Pour plus de fidélité au niveau des tests de performance, nous avons hébergé notre application sur un serveur en ligne (hébergeur o2switch).
 
-## Explication du test de performance <span id="explication"></span>
+<h2 id="explications">Explication du test de performance</h2>
 
 Nous faisons 5 tests de performance identique par site. Sur chaque donnée récoltée, nous ferons ensuite la moyenne des 5 tests afin d'avoir des résultats fiables sur lesquels nous appuyer.
 
@@ -26,7 +26,7 @@ Paramètres de l'audit google :
 -   Sur Desktop
 -   Performance / Best practices
 
-## Résultats des relevés de performance <span id="resultats"></span>
+<h2 id="resultats">Résultats des relevés de performance</h2>
 
 ### [todolistme.net](http://todolistme.net/)
 
