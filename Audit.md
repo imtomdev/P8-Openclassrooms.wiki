@@ -75,28 +75,49 @@ Pour visualiser les résultats des tests de performance réalisés par Google, v
 
 ## Conclusions
 
-todolistme (avec pub) :
+Nos résultats ainsi que les comptes rendu de l'outil "Audits" de Google nous permettent de montrer que le site todolistme.net est beaucoup moins performant que notre application. Néanmoins, tous les résultats présentés ici sont à nuancer car la pub présente sur le site todolistme.net joue un rôle important sur la performance du site. Pour celà, nous avons réaliser deux tests sur le site todolistme.net : avec et sans pub (à l'aide d'un bloqueur de publicité).
 
-- chargement infini des ressources due au chargement de la pub (le dom se charge mais ce n'est pas optimisé)
-- image pas au bon format
-- la page d'accueil lente à charger (chargement des pubs, pas de minification js / css)
-- pas de système de cache efficace pour les assets (css, img, js)
-- le nombre de requete est trop important : trop de requete pour les pubs (préféré l'utilisation d'un outil pour la pub, le plus opti étant google ads)
-- utilisé https sur le site : l'application enregistre les todos des utilisateurs dans le local storage, il est donc préférable de charger le site sur un canal sécurisé
-- la version de jquery (2.2.4) n'est pas à jour et contient des failles de sécurité
+### todolistme.net : pub vs sans pub
 
-todolistme (sans pub) :
+Les résultats sont ici logiques : le chargement de la page est beaucoup plus rapide sur le site quand les pubs ne sont pas chargées. 
 
-- résultats meilleurs car la pub n'est pas chargée, mais toujours des problèmes concernant les images, l'https, et la version de jquery
-- nombre de requete beaucoup moins important car la pub n'est pas chargé
+Au niveau de nos résultats, nous avons observé que le chargement total des ressources étaient "infini" quand le site chargait les pubs. Cela est du au fait que la publicité n'est pas bien optimisée.
 
-todolistapp :
+Dans le cas d'une application légère comme la todolist, cela n'impacte pas forcément le chargement du DOM et de l'application. Néanmoins, sur une application complexe, cela peut s'avérer contraignant pour exécuter des requêtes en fonction du comportement des utilisateurs.
 
-- performances optimales : le nombre de requete est faible, le poids des ressources à charger aussi.
-- A prendre en considération : il n'y a pas de pub
-- Axes d'amélioration : 
-  - https
-  - charger direct le css et les images (pour gagner plusieurs requetes) -> config webpack ?
-  - minifier le js et le css
+### todolistme.net (sans pub) vs. todolistapp
 
-### 
+Au vu de nos résultats, il était plus logique de comparer nos deux applications en bloquant la publicité sur todolistme.net, afin de se rapprocher au maximum du comportement actuel de notre application.
+
+#### Format des images
+
+Le format des images n'est pas bon sur le site todolistme.net. Il faut faire attention à utiliser les bons formats d'image tel que PNG ou JPEG afin de bénéficier d'une meilleur compression des images, et donc d'optimiser le poids des ressources chargées.
+
+#### Traitements des sources js et css
+
+D'une application à l'autre, les sources js et css pourraient être optimisées. Pour commencer, le javascript et le css ne sont pas minifiés. Lors du passage en production d'une application, il est essentiel de minifier les fichiers javascript et css afin d'optimiser, une nouvelle fois, le poids des ressources chargées. 
+
+Concrêtement la minification d'un fichier permet de supprimer les espaces et les sauts de ligne entre les lignes de code et réduire la longueur des variables. Le code devient incompréhensible, c'est pour celà qu'il faut seulement lorsqu'une application est entièrement fonctionnelle.
+
+#### https
+
+Un point faible des deux applications est qu'elle ne charge pas dans un canal sécurisé comme le https. Il n'est pas forcément nécessaire de passer toutes les applications et sites en https mais dans le cas où on traite et enregistre des todos qui peuvent comporter des données sensibles (mot de passe, email etc...), il est nécessaire de charger les ressources sur un canal sécurisé.
+
+#### jQuery
+
+Sur l'application todolistme.net, la version de jQuery utilisé est obsolète et contient des failles de sécurité. C'est encore une fois contraignant par rapport à la gestion des données sensibles des utilisateurs.
+
+Cela nous permet d'introduire dans cet audit le concept de gestion des paquets utilisé dans une application. Une fois en production, une application doit toujours être surveillée pour maintenir à jour les versions des librairies js ou css utilisées. C'est déja le cas sur notre application, qui est contruite avec la gestion des dépendances de NodeJS.
+
+#### Webpack, une amélioration ?
+
+Une amélioration possible de notre application serait d'utilisé Webpack, le gestionnaire de module qui nous permettrait de rectifier plusieurs choses sur l'application :
+
+- Minifier le JS et le CSS
+- Diminuer le nombre de requête dans le fichier index.html
+- Pouvoir utiliser le lazyLoading qui permet de charger seulement le code quand on en a besoin (augmentation des performances)
+- Avoir un système de cache plus efficace
+- Lors du développement : avoir une gestion des erreurs plus efficaces (couplé à nos tests unitaires)
+- Le code de l'application serait plus maintenable
+
+Vous pouvez observer une version de l'[application en Webpack ici]() ainsi que [le code optimisé]()
