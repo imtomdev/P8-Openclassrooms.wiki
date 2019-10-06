@@ -73,7 +73,7 @@ Pour visualiser les résultats des tests de performance réalisés par Google, v
 -> [todolistme.net (sans pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_sans_pub.html)
 -> [todolistapp](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_audit.html)
 
-## Conclusions <span id="conclusions"></span>
+## {#conclusions} Conclusions
 
 Nos résultats ainsi que les comptes rendu de l'outil "Audits" de Google nous permettent de montrer que le site todolistme.net est beaucoup moins performant que notre application. Néanmoins, tous les résultats présentés ici sont à nuancer car la pub présente sur le site todolistme.net joue un rôle important sur la performance du site. Pour celà, nous avons réaliser deux tests sur le site todolistme.net : avec et sans pub (à l'aide d'un bloqueur de publicité).
 
