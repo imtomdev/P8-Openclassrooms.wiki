@@ -122,4 +122,4 @@ Une amélioration possible de notre application serait d'utilisé Webpack, le ge
 
 Vous pouvez observer une version de l'[application en Webpack ici](http://dev.thomas-claireau.fr/todolistapp/webpack/) ainsi que [le code optimisé](https://github.com/thomas-claireau/P8-Openclassrooms/tree/webpack)
 
-A titre de comparaison, vous pouvez aussi [observer le résultat](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_webpack_audit) de l'audit de Chrome Dev Tools
+A titre de comparaison, vous pouvez aussi [observer le résultat](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_webpack_audit.html) de l'audit de Chrome Dev Tools
