@@ -53,9 +53,9 @@ Attention : l'action de supprimer une tâche est irréversible.
 
 </details>
 
-Pour marquer une tâche comme terminée, appuyer sur le rond à gauche de votre tâche. Si tout s'est bien passé, votre tâche se barre et prend un aspect grisé. Le rond quant à lui passe en vert.
+Pour marquer une tâche comme terminée, appuyez sur le rond à gauche de votre tâche. Si tout s'est bien passé, votre tâche se barre et prend un aspect grisé. Le rond quant à lui passe en vert.
 
-Vous pouvez à tout moment revenir en arrière et décocher une tâche si celle-ci n'est pas finalement pas terminée.
+Vous pouvez à tout moment revenir en arrière et décocher une tâche si celle-ci n'est finalement pas terminée.
 
 <h2 id="display-completed">Afficher toutes les tâches terminées</h2>
 
@@ -65,7 +65,7 @@ Vous pouvez à tout moment revenir en arrière et décocher une tâche si celle-
 
 </details>
 
-Pour afficher toutes les tâches que vous avez terminées, appuyer sur l'onglet _Completed_. Vous y verrez toutes vos tâches terminées.
+Pour afficher toutes les tâches que vous avez terminées, appuyez sur l'onglet _Completed_. Vous y verrez toutes vos tâches terminées.
 
 <h2 id="display-active">Afficher toutes les tâches actives</h2>
 
@@ -75,7 +75,7 @@ Pour afficher toutes les tâches que vous avez terminées, appuyer sur l'onglet 
 
 </details>
 
-Pour afficher toutes les tâches encore actives, appuyer sur l'onglet _Active_. Vous y verrez toutes vos tâches actives.
+Pour afficher toutes les tâches encore actives, appuyez sur l'onglet _Active_. Vous y verrez toutes vos tâches actives.
 
 <h2 id="remove-completed">Supprimer toutes les tâches terminées</h2>
 
@@ -87,4 +87,4 @@ Pour afficher toutes les tâches encore actives, appuyer sur l'onglet _Active_. 
 
 Pour supprimer toutes les tâches terminées, cliquez sur _Clear completed_.
 
-Attention : cette action est irréverssible.
+Attention : cette action est irréversible.
