@@ -1,17 +1,26 @@
 Liste des différentes améliorations apportées au code de l'application : 
 
-- [Simplification du code]()
-  - [Suppression code inutile]()
-  - [Refactorisation de la méthode `bind()`]()
-- [Passage du projet sous Webpack 4]()
+- [Simplification du code ](#simplification-du-code)
+  - [Suppression code inutile ](#suppression-code-inutile)
+    - [Une boucle inutile ](#une-boucle-inutile)
+      - [`controller.js - removeItem()` #157](#controllerjs---removeitem-157)
+    - [Des conditions améliorées ](#des-conditions-am%c3%a9lior%c3%a9es)
+      - [`controller.js - addItem()` #86](#controllerjs---additem-86)
+      - [`store.js - find()` #36](#storejs---find-36)
+      - [`view.js - _elementComplete()` #60](#viewjs---elementcomplete-60)
+      - [`view.js - _editItem()` #80](#viewjs---edititem-80)
+      - [`view.js - _editItemDone()` #101](#viewjs---edititemdone-101)
+  - [Refactorisation de la méthode `bind()` ](#refactorisation-de-la-m%c3%a9thode-bind)
+    - [`view.js - bind()` #214](#viewjs---bind-214)
+- [Passage du projet sous Webpack 4 ](#passage-du-projet-sous-webpack-4)
 
-## Simplification du code
+## Simplification du code <span id="simplification"></span>
 
-### Suppression code inutile
-
+### Suppression code inutile <span id="suppression"></span>
+ 
 Nous avons ici fait des améliorations au niveau de la synthaxe du code. Dans tous les cas, le projet fonctionne mais nos améliorations améliore la qualité du code.
 
-#### Une boucle inutile
+#### Une boucle inutile <span id="boucle"></span>
 
 L'amélioration ici a été de supprimer la boucle `forEach` qui servait simplement à afficher un console.log de l'élément supprimé. 
 
@@ -61,7 +70,7 @@ removeItem(id) {
 }
 ````
 
-#### Des conditions améliorées
+#### Des conditions améliorées <span id="conditions"></span>
 
 Les 5 cas suivant présentent une amélioration de la synthaxe du code. Au lieu d'utiliser une condition pour effectuer un simple `return`, nous allons utiliser une condition dans tous le code. C'est une manière plus logique de faire.
 
@@ -257,7 +266,7 @@ _editItemDone(id, title) {
 ````
 
 
-### Refactorisation de la méthode `bind()`
+### Refactorisation de la méthode `bind()` <span id="bind"></span>
 
 Nous avons remplacé les conditions `if else if` par un traitement `switch`. Ce choix à plusieurs avantages :
 
@@ -366,7 +375,7 @@ bind(event, handler) {
 }
 ````
 
-## Passage du projet sous Webpack 4
+## Passage du projet sous Webpack 4 <span id="webpack"></span>
 
 Pour les besoins de notre audit de performance, nous avons testé une configuration du projet sous Webpack 4. Il s'avère que le projet est beaucoup plus performant et maintenable sous Webpack. Il s'agit donc d'une amélioration que vous pouvez consulter ici :
 
