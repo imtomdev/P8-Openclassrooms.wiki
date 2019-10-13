@@ -1,18 +1,23 @@
 Liste des différentes améliorations apportées au code de l'application : 
 
-- [Création de classes -> norme ES6]()
 - [Simplification du code]()
   - [Suppression code inutile]()
   - [Refactorisation de la méthode `bind()`]()
 - [Passage du projet sous Webpack 4]()
 
-## Création de classes -> norme ES6
-
 ## Simplification du code
 
 ### Suppression code inutile
 
-#### `controller.js - removeItem()` #157
+Nous avons ici fait des améliorations au niveau de la synthaxe du code. Dans tous les cas, le projet fonctionne mais nos améliorations améliore la qualité du code.
+
+#### Une boucle inutile
+
+L'amélioration ici a été de supprimer la boucle `forEach` qui servait simplement à afficher un console.log de l'élément supprimé. 
+
+Au lieu de ça, nous avons ajouté ce console.log directement dans la méthode remove du modèle. Grâce à cette amélioration, nous économisons une boucle et un traitement inutile.
+
+##### `controller.js - removeItem()` #157
 
 Code initial :
 
@@ -56,9 +61,11 @@ removeItem(id) {
 }
 ````
 
-##### Explications :
+#### Des conditions améliorées
 
-#### `controller.js - addItem()` #86
+Les 5 cas suivant présentent une amélioration de la synthaxe du code. Au lieu d'utiliser une condition pour effectuer un simple `return`, nous allons utiliser une condition dans tous le code. C'est une manière plus logique de faire.
+
+##### `controller.js - addItem()` #86
 
 Code initial :
 
@@ -92,9 +99,7 @@ addItem(title) {
 }
 ````
 
-##### Explications :
-
-#### `store.js - find()` #36
+##### `store.js - find()` #36
 
 Code initial :
 
@@ -138,9 +143,7 @@ find(query, callback) {
 }
 ````
 
-##### Explications :
-
-#### `view.js - _elementComplete()` #60
+##### `view.js - _elementComplete()` #60
 
 Code initial :
 
@@ -173,9 +176,7 @@ _elementComplete(id, completed) {
 }
 ````
 
-##### Explications :
-
-#### `view.js - _editItem()` #80
+##### `view.js - _editItem()` #80
 
 Code initial :
 
@@ -215,9 +216,7 @@ _editItem(id, title) {
 }
 ````
 
-##### Explications :
-
-#### `view.js - _editItemDone()` #101
+##### `view.js - _editItemDone()` #101
 
 Code initial :
 
@@ -257,12 +256,18 @@ _editItemDone(id, title) {
 }
 ````
 
-##### Explications :
 
+### Refactorisation de la méthode `bind()`
 
-## Refactorisation de la méthode `bind()`
+Nous avons remplacé les conditions `if else if` par un traitement `switch`. Ce choix à plusieurs avantages :
 
-### `view.js - bind()` #214
+- Lisibilité du code
+- Maintenabilité du code
+- Performance du traitement
+
+A plus grande échelle, ce choix améliorerait surement les performances d'un projet.
+
+#### `view.js - bind()` #214
 
 Code initial :
 
@@ -361,7 +366,10 @@ bind(event, handler) {
 }
 ````
 
-#### Explications :
-
 ## Passage du projet sous Webpack 4
+
+Pour les besoins de notre audit de performance, nous avons testé une configuration du projet sous Webpack 4. Il s'avère que le projet est beaucoup plus performant et maintenable sous Webpack. Il s'agit donc d'une amélioration que vous pouvez consulter ici :
+
+- Le [code du projet](https://github.com/thomas-claireau/P8-Openclassrooms/tree/webpack) sous webpack
+- Le [projet en ligne](http://dev.thomas-claireau.fr/todolistapp/webpack/) sous webpack
 
