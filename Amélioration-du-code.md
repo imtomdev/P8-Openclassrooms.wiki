@@ -1,5 +1,8 @@
 Liste des différentes améliorations apportées au code de l'application : 
 
+- [Correction des bugs](#correction-des-bugs)
+  - [`controller.js - addItem()` - Faute de frappe](#controllerjs---additem---faute-de-frappe)
+  - [`store.js - save()` - Création des ID](#storejs---save---cr%c3%a9ation-des-id)
 - [Simplification du code](#simplification-du-code)
   - [Suppression code inutile](#suppression-code-inutile)
     - [Une boucle inutile](#une-boucle-inutile)
@@ -13,6 +16,63 @@ Liste des différentes améliorations apportées au code de l'application :
   - [Refactorisation de la méthode `bind()`](#refactorisation-de-la-m%c3%a9thode-bind)
     - [`view.js - bind()` #214](#viewjs---bind-214)
 - [Passage du projet sous Webpack 4](#passage-du-projet-sous-webpack-4)
+
+## Correction des bugs
+
+### `controller.js - addItem()` - Faute de frappe
+
+Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode `addItem()` (`adddItem()`). Ce bug empêchait tout simplement la création de nouvelles tâches.
+
+````javascript
+Controller.prototype.addItem = function (title) { // avant : adddItem
+	var self = this;
+
+	if (title.trim() === '') {
+		return;
+	}
+
+	self.model.create(title, function () {
+		self.view.render('clearNewTodo');
+		self._filter(true);
+	});
+};
+````
+
+### `store.js - save()` - Création des ID
+
+La création des ID n'est pas un bug mais pourrait le devenir car la façon de créer l'identifiant ne le rend pas unique. Et si deux identifiants étaient amenés à être identique, il y aurait un bug.
+
+Pour corriger celà, il est possible d'utiliser une méthode basée sur la génération de date. On utilisera ici la méthode `Date.now()` qui renvoie le nombre de millisecondes écoulées depuis le 1er Janvier 1970. Cet identifiant est donc unique !
+
+Voici la méthode save, améliorée :
+
+````javascript
+save(updateData, callback, id) {
+    var data = JSON.parse(localStorage[this._dbName]);
+    var todos = data.todos;
+    callback = callback || function() {};
+
+    // Si un ID a été renseigné, trouver l'item et mettre à jour chaque propriété
+    if (id) {
+        for (var i = 0; i < todos.length; i++) {
+            if (todos[i].id === id) {
+                for (var key in updateData) {
+                    todos[i][key] = updateData[key];
+                }
+                break;
+            }
+        }
+        localStorage[this._dbName] = JSON.stringify(data);
+        callback.call(this, todos);
+    } else {
+        // Assigner un ID
+        updateData.id = Date.now();
+        todos.push(updateData);
+        localStorage[this._dbName] = JSON.stringify(data);
+        callback.call(this, [updateData]);
+    }
+}
+````
 
 ## Simplification du code
 
