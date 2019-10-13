@@ -11,7 +11,7 @@
     4. [Montrer toutes les todos actives](<https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Fonctionnement-du-projet-(non-technique)#display-completed>)
     5. [Montreer toutes les todos terminées](<https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Fonctionnement-du-projet-(non-technique)#display-active>)
     6. [Supprimer les todos terminées](<https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Fonctionnement-du-projet-(non-technique)#remove-completed>)
-2. <a href="./docs/index.html">Documentation technique</a>
+2. <a href="https://dev.thomas-claireau.fr/todolistapp/docs/">Documentation technique</a>
 3. [Audit de l'application et d'un concurrent direct](https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Audit-de-performance---todolistme.net-vs.-todolistapp)
     1. [Explications de l'audit](https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Audit-de-performance---todolistme.net-vs.-todolistapp#explications)
     2. [Résultats](https://github.com/thomas-claireau/P8-Openclassrooms/wiki/Audit-de-performance---todolistme.net-vs.-todolistapp#resultats)
