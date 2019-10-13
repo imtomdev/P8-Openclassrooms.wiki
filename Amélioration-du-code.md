@@ -18,7 +18,7 @@ Liste des différentes améliorations apportées au code de l'application :
 
 ### Suppression code inutile
  
-Nous avons ici fait des améliorations au niveau de la synthaxe du code. Dans tous les cas, le projet fonctionne mais nos améliorations améliore la qualité du code.
+Nous avons ici fait des améliorations au niveau de la synthaxe du code. Dans tous les cas, le projet fonctionne mais nos changements améliorent la qualité du code.
 
 #### Une boucle inutile
 
@@ -72,7 +72,7 @@ removeItem(id) {
 
 #### Des conditions améliorées
 
-Les 5 cas suivant présentent une amélioration de la synthaxe du code. Au lieu d'utiliser une condition pour effectuer un simple `return`, nous allons utiliser une condition dans tous le code. C'est une manière plus logique de faire.
+Les 5 cas suivant présentent une amélioration de la syntaxe du code. Au lieu d'utiliser une condition pour effectuer un simple `return`, nous allons utiliser une condition dans tous le code. C'est une manière plus logique de faire.
 
 ##### `controller.js - addItem()` #86
 
