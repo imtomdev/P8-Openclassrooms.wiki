@@ -10,7 +10,7 @@ Liste des différentes améliorations apportées au code de l'application :
       - [`view.js - _elementComplete()` #60](#viewjs---elementcomplete-60)
       - [`view.js - _editItem()` #80](#viewjs---edititem-80)
       - [`view.js - _editItemDone()` #101](#viewjs---edititemdone-101)
-  - [Refactorisation de la méthode `bind()` ](#refactorisation-de-la-m%c3%a9thode-bind)
+  - [Refactorisation de la méthode `bind()` ](#bind)
     - [`view.js - bind()` #214](#viewjs---bind-214)
 - [Passage du projet sous Webpack 4 ](#passage-du-projet-sous-webpack-4)
 
