@@ -4,11 +4,11 @@ Pour plus de fidélité au niveau des tests de performance, nous avons hébergé
 
 <h2 id="explications">Explication du test de performance</h2>
 
-Nous faisons 5 tests de performance identique par site. Sur chaque donnée récoltée, nous ferons ensuite la moyenne des 5 tests afin d'avoir des résultats fiables sur lesquels nous appuyer.
+Nous faisons 5 tests de performance identiques par site. Sur chaque donnée récoltée, nous ferons ensuite la moyenne des 5 tests afin d'avoir des résultats fiables sur lesquels nous appuyer.
 
 Après chaque test de performance, chaque application est rechargée entièrement, y compris le cache de l'application.
 
-Concernant l'application [todolistme.net](), nous avons aussi réaliser des tests avec et sans bloqueur de publicité. En effet, nous nous sommes rendu compte que les ressources transférées sur le site pour charger la publicité étaient assez important (chargement infini), ce qui impacte tous les facteurs de performances du site.
+Concernant l'application [todolistme.net](http://todolistme.net), nous avons aussi réalisé des tests avec et sans bloqueur de publicité. En effet, nous nous sommes rendu compte que les ressources transférées sur le site pour charger la publicité étaient assez important (chargement infini), ce qui impacte tous les facteurs de performances du site.
 
 ### Bonus : relevés de performance avec l'outil "Audit" de Google Dev Tools
 
@@ -16,7 +16,7 @@ Pour compléter nos données, nous avons aussi effectué un test sur chaque appl
 
 Grâce à ces données, nous allons pouvoir allez plus loin dans notre audit afin d'optimiser notre application.
 
-Cette outil nous permet de réaliser un test encore plus fiable sur chaque application car il simule la même connexion entre les tests.
+Cet outil nous permet de réaliser un test encore plus fiable sur chaque application car il simule la même connexion entre les tests.
 
 Paramètres de l'audit google :
 
@@ -73,13 +73,13 @@ Pour visualiser les résultats des tests de performance réalisés par Google, v
 
 <h2 id="conclusions">Conclusions</h2>
 
-Nos résultats ainsi que les comptes rendu de l'outil "Audits" de Google nous permettent de montrer que le site todolistme.net est beaucoup moins performant que notre application. Néanmoins, tous les résultats présentés ici sont à nuancer car la pub présente sur le site todolistme.net joue un rôle important sur la performance du site. Pour celà, nous avons réaliser deux tests sur le site todolistme.net : avec et sans pub (à l'aide d'un bloqueur de publicité).
+Nos résultats ainsi que les comptes rendu de l'outil "Audits" de Google nous permettent de montrer que le site todolistme.net est beaucoup moins performant que notre application. Néanmoins, tous les résultats présentés ici sont à nuancer car la pub présente sur le site todolistme.net joue un rôle important sur la performance du site. Pour cela, nous avons réaliser deux tests sur le site todolistme.net : avec et sans pub (à l'aide d'un bloqueur de publicité).
 
 ### todolistme.net : pub vs sans pub
 
 Les résultats sont ici logiques : le chargement de la page est beaucoup plus rapide sur le site quand les pubs ne sont pas chargées.
 
-Au niveau de nos résultats, nous avons observé que le chargement total des ressources étaient "infini" quand le site chargait les pubs. Cela est du au fait que la publicité n'est pas bien optimisée.
+Au niveau de nos résultats, nous avons observé que le chargement total des ressources étaient "infini" quand le site chargeait les pubs. Cela est du au fait que la publicité n'est pas bien optimisée.
 
 Dans le cas d'une application légère comme la todolist, cela n'impacte pas forcément le chargement du DOM et de l'application. Néanmoins, sur une application complexe, cela peut s'avérer contraignant pour exécuter des requêtes en fonction du comportement des utilisateurs.
 
@@ -95,7 +95,7 @@ Le format des images n'est pas bon sur le site todolistme.net. Il faut faire att
 
 D'une application à l'autre, les sources js et css pourraient être optimisées. Pour commencer, le javascript et le css ne sont pas minifiés. Lors du passage en production d'une application, il est essentiel de minifier les fichiers javascript et css afin d'optimiser, une nouvelle fois, le poids des ressources chargées.
 
-Concrêtement la minification d'un fichier permet de supprimer les espaces et les sauts de ligne entre les lignes de code et réduire la longueur des variables. Le code devient incompréhensible, c'est pour celà qu'il faut seulement lorsqu'une application est entièrement fonctionnelle.
+Concrètement la minification d'un fichier permet de supprimer les espaces et les sauts de ligne entre les lignes de code et réduire la longueur des variables. Le code devient incompréhensible, c'est pour cela qu'il faut seulement le faire lorsqu'une application est entièrement fonctionnelle.
 
 #### https
 
@@ -105,7 +105,7 @@ Un point faible des deux applications est qu'elle ne charge pas dans un canal s�
 
 Sur l'application todolistme.net, la version de jQuery utilisé est obsolète et contient des failles de sécurité. C'est encore une fois contraignant par rapport à la gestion des données sensibles des utilisateurs.
 
-Cela nous permet d'introduire dans cet audit le concept de gestion des paquets utilisé dans une application. Une fois en production, une application doit toujours être surveillée pour maintenir à jour les versions des librairies js ou css utilisées. C'est déja le cas sur notre application, qui est contruite avec la gestion des dépendances de NodeJS.
+Cela nous permet d'introduire dans cet audit le concept de gestion des paquets utilisé dans une application. Une fois en production, une application doit toujours être surveillée pour maintenir à jour les versions des librairies js ou css utilisées. C'est déjà le cas sur notre application, qui est construite avec la gestion des dépendances de NodeJS.
 
 #### Webpack, une amélioration ?
 
