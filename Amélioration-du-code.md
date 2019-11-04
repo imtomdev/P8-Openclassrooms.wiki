@@ -440,5 +440,5 @@ bind(event, handler) {
 Pour les besoins de notre audit de performance, nous avons testé une configuration du projet sous Webpack 4. Il s'avère que le projet est beaucoup plus performant et maintenable sous Webpack. Il s'agit donc d'une amélioration que vous pouvez consulter ici :
 
 - Le [code du projet](https://github.com/thomas-claireau/P8-Openclassrooms/tree/webpack) sous webpack
-- Le [projet en ligne](http://dev.thomas-claireau.fr/todolistapp/webpack/) sous webpack
+- Le [projet en ligne](http://app.thomas-claireau.fr/openclassrooms/todolistapp/webpack/) sous webpack
 
