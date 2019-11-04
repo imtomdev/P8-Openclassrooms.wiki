@@ -1,4 +1,4 @@
-Nous allons présenter dans cette partie un comparatif de performance entre l'application [todolistme.net](http://todolistme.net/) et notre application, [todolistapp](http://dev.thomas-claireau.fr/todolistapp/).
+Nous allons présenter dans cette partie un comparatif de performance entre l'application [todolistme.net](http://todolistme.net/) et notre application, [todolistapp](http://app.thomas-claireau.fr/openclassrooms/todolistapp/).
 
 Pour plus de fidélité au niveau des tests de performance, nous avons hébergé notre application sur un serveur en ligne (hébergeur o2switch).
 
@@ -50,7 +50,7 @@ Paramètres de l'audit google :
 | Chargement du DOM (s)     | 1,31 | 1,73 | 1,51 | 1,28 | 1,58 | 1,48  |
 | Chargement de la page (s) | 3,27 | 3,63 | 3,18 | 3,58 | 3,23 | 3,38  |
 
-### [todolistapp](http://dev.thomas-claireau.fr/todolistapp/) - Notre application
+### [todolistapp](http://app.thomas-claireau.fr/openclassrooms/todolistapp/) - Notre application
 
 Par défaut, notre application ne charge pas de publicité.
 
@@ -67,9 +67,9 @@ Par défaut, notre application ne charge pas de publicité.
 
 Pour visualiser les résultats des tests de performance réalisés par Google, vous pouvez suivre les liens suivants :
 
--   [todolistme.net (avec pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_avec_pub.html)
--   [todolistme.net (sans pub)](http://dev.thomas-claireau.fr/todolistapp/audits/todolistme.net_audit_sans_pub.html)
--   [todolistapp](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_audit.html)
+-   [todolistme.net (avec pub)](http://app.thomas-claireau.fr/openclassrooms/todolistapp/audits/todolistme.net_audit_avec_pub.html)
+-   [todolistme.net (sans pub)](http://app.thomas-claireau.fr/openclassrooms/todolistapp/audits/todolistme.net_audit_sans_pub.html)
+-   [todolistapp](http://app.thomas-claireau.fr/openclassrooms/todolistapp/audits/todolistapp_audit.html)
 
 <h2 id="conclusions">Conclusions</h2>
 
@@ -118,6 +118,6 @@ Une amélioration possible de notre application serait d'utilisé Webpack, le ge
 -   Lors du développement : avoir une gestion des erreurs plus efficaces (couplé à nos tests unitaires)
 -   Le code de l'application serait plus maintenable
 
-Vous pouvez observer une version de l'[application en Webpack ici](http://dev.thomas-claireau.fr/todolistapp/webpack/) ainsi que [le code optimisé](https://github.com/thomas-claireau/P8-Openclassrooms/tree/webpack)
+Vous pouvez observer une version de l'[application en Webpack ici](http://app.thomas-claireau.fr/openclassrooms/todolistapp/webpack/) ainsi que [le code optimisé](https://github.com/thomas-claireau/P8-Openclassrooms/tree/webpack)
 
-A titre de comparaison, vous pouvez aussi [observer le résultat](http://dev.thomas-claireau.fr/todolistapp/audits/todolistapp_webpack_audit.html) de l'audit de Chrome Dev Tools
+A titre de comparaison, vous pouvez aussi [observer le résultat](http://app.thomas-claireau.fr/openclassrooms/todolistapp/audits/todolistapp_webpack_audit.html) de l'audit de Chrome Dev Tools
